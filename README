@@ -1,0 +1,12 @@
+//NAME:Evan Luu
+//NETID:ehpo
+
+Design Overview:
+This scheduler uses a List Scheduling algorithm with two functional units (f0 and f1). 
+It features a full register renaming pass to eliminate false dependencies and builds a comprehensive data/memory dependence graph.
+
+Optimizations Implemented:
+- Early Release: I implemented weighted graph edges to satisfy memory serial dependencies (WAR, WAW) upon instruction issue rather than retirement. This eliminated artificial 5-cycle bottlenecks and drastically improved block execution time.
+
+Execution:
+Run using the provided `./schedule` bash script which wraps the Python execution.
