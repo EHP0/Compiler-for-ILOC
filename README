@@ -1,5 +1,3 @@
-//NAME:Evan Luu
-//NETID:ehpo
 
 Design Overview:
 This scheduler uses a List Scheduling algorithm with two functional units (f0 and f1). 
